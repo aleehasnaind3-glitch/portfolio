@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Professional Portfolio</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Background Animation -->
+  <div class="bg-animation"></div>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">PORTFOLIO</h1>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="menu-btn">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+
+    <div class="hero-text">
+      <h3>Hello, I'm</h3>
+      <h1>Hasnain Ali Haider</h1>
+
+      <h2>
+        I'm a
+        <span class="typing"></span>
+      </h2>
+
+      <p>
+        I create beautiful, modern, high-performance websites
+        with smooth user experiences and premium UI design.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">View Work</a>
+        <a href="#contact" class="btn secondary">Hire Me</a>
+      </div>
+
+      <div class="socials">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://i.imgur.com/q4V8N6P.png" alt="">
+    </div>
+
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+
+    <div class="section-title">
+      <h2>About Me</h2>
+    </div>
+
+    <div class="about-container">
+
+      <div class="about-image">
+        <img src="https://i.imgur.com/q4V8N6P.png" alt="">
+      </div>
+
+      <div class="about-content">
+        <h3>Professional Web Developer</h3>
+
+        <p>
+          I specialize in creating premium responsive websites
+          with modern UI/UX design principles.
+          My goal is to build digital experiences that look
+          stunning and perform flawlessly.
+        </p>
+
+        <div class="info-grid">
+          <div>
+            <span>Name:</span>
+            <p>Your Name</p>
+          </div>
+
+          <div>
+            <span>Email:</span>
+            <p>your@email.com</p>
+          </div>
+
+          <div>
+            <span>Experience:</span>
+            <p>3+ Years</p>
+          </div>
+
+          <div>
+            <span>Location:</span>
+            <p>Canada</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Skills -->
+  <section class="skills" id="skills">
+
+    <div class="section-title">
+      <h2>Skills</h2>
+    </div>
+
+    <div class="skills-container">
+
+      <div class="skill">
+        <p>HTML</p>
+        <div class="bar"><span style="width:95%"></span></div>
+      </div>
+
+      <div class="skill">
+        <p>CSS</p>
+        <div class="bar"><span style="width:90%"></span></div>
+      </div>
+
+      <div class="skill">
+        <p>JavaScript</p>
+        <div class="bar"><span style="width:85%"></span></div>
+      </div>
+
+      <div class="skill">
+        <p>React</p>
+        <div class="bar"><span style="width:80%"></span></div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+
+    <div class="section-title">
+      <h2>Projects</h2>
+    </div>
+
+    <div class="project-grid">
+
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="">
+        <div class="project-content">
+          <h3>Modern Dashboard</h3>
+          <p>Professional admin dashboard with analytics.</p>
+          <a href="#">View Project</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f" alt="">
+        <div class="project-content">
+          <h3>E-Commerce Website</h3>
+          <p>Premium shopping website with animations.</p>
+          <a href="#">View Project</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="">
+        <div class="project-content">
+          <h3>AI Web App</h3>
+          <p>Interactive AI application with modern UI.</p>
+          <a href="#">View Project</a>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+
+    <div class="section-title">
+      <h2>Contact Me</h2>
+    </div>
+
+    <form class="contact-form">
+
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Your Email" required>
+
+      <textarea rows="6" placeholder="Your Message"></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
